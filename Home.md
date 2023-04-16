@@ -1,1 +1,1 @@
-Welcome to the learning-center.github.io wiki!
+Welcome to the learning.github.io wiki!
